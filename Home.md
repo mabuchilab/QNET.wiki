@@ -7,6 +7,6 @@ There are special pages for [Feature Requests][], [Code Examples][] or more back
 
 
 
-[Feature Requests]: Feature-Requests
-[Code Examples]: Code-Examples
-[component models]: Component-Models
+[Feature Requests]: wiki/Feature-Requests
+[Code Examples]: wiki/Code-Examples
+[component models]: wiki/Component-Models

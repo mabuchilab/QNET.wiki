@@ -13,6 +13,19 @@ Embedded Code Example::
     S = ca.identity_matrix(1)
     cavity_model = ca.SLH(S, L, H)
 
+which corresponds to an SLH cavity model of:
+
+.. math::
+
+    H = \Delta a^\dagger a
+
+    L = \sqrt{\kappa} a
+
+    S = 1
+
+
+
+
 Or visit the linked gist gist example_.
 
 .. _example: https://gist.github.com/4255134

@@ -1,0 +1,19 @@
+Use this page to directly share some code examples or to link to some gists_ that you would like to share.
+
+Embedded Code Example::
+
+    import qnet.circuit_algebra as ca
+    import sympy    
+    
+    Q = ca.local_space('Q')
+    a = ca.Destroy(Q)
+    Delta, kappa = sympy.symbols('Delta, kappa', real = True)
+    H = Delta * a.dag() * a
+    L = ca.Matrix([[ca.sqrt(Delta) * a]])
+    S = ca.identity_matrix(1)
+    cavity_model = ca.SLH(S, L, H)
+
+Or visit the linked gist gist example_.
+
+.. _example: https://gist.github.com/4255134
+.. _gists: https://gist.github.com/

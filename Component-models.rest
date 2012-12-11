@@ -1,0 +1,38 @@
+We group the component models by their function.
+
+Static components
+=================
+
+*   The Beamsplitter model
+    
+    The beamsplitter model is a pure scattering component
+
+*   The coherent displacement model
+
+*   The coherent phase model
+
+Linear Cavity Models
+====================
+
+Without gain (passive):
+-----------------------
+
+
+With gain (active):
+-------------------
+
+
+Non-linear Cavity Models
+========================
+
+
+Logic-Models:
+=============
+
+
+Miscellaneous:
+==============
+
+*   Delay model
+
+

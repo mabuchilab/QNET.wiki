@@ -2,31 +2,31 @@ Use this page to directly share some code examples or to link to some gists_ tha
 
 Embedded Code Example::
 
-    import qnet.circuit_algebra as ca
-    import sympy    
-    
-    Q = ca.local_space('Q')
-    a = ca.Destroy(Q)
-    Delta, kappa = sympy.symbols('Delta, kappa', real = True)
-    H = Delta * a.dag() * a
-    L = ca.Matrix([[ca.sqrt(Delta) * a]])
-    S = ca.identity_matrix(1)
-    cavity_model = ca.SLH(S, L, H)
+```python
+import qnet.circuit_algebra as ca
+import sympy    
+
+Q = ca.local_space('Q')
+a = ca.Destroy(Q)
+Delta, kappa = sympy.symbols('Delta, kappa', real = True)
+H = Delta * a.dag() * a
+L = ca.Matrix([[ca.sqrt(Delta) * a]])
+S = ca.identity_matrix(1)
+cavity_model = ca.SLH(S, L, H)
+```
 
 which corresponds to an SLH cavity model of:
 
 .. math::
-
-    H = \Delta a^\dagger a
-
-    L = \sqrt{\kappa} a
-
-    S = 1
+    H & = \Delta a^\dagger a \\
+    L & = \sqrt{\kappa} a \\
+    S & = 1
 
 
 
 
-Or visit the linked gist gist example_.
+
+Or visit the linked gist example_.
 
 .. _example: https://gist.github.com/4255134
 .. _gists: https://gist.github.com/

@@ -1,9 +1,11 @@
 Welcome to the QNET wiki!
 
 This wiki will serve as a platform for users to exchange practical tips on setting up and using the QNET package.
-There are special pages for `Feature Requests`__, `Code Examples`__, or more background on the circuit library `component models`__.
+
+There are special pages for `Feature Requests`__ and `Code Examples`__, and `Frequently Asked Questions`__.
 
 __ wiki/Feature-Requests
 __ wiki/Code-Examples
 __ wiki/Component-Models
+__ wiki/FAQ
 

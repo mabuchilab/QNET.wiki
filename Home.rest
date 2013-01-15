@@ -6,6 +6,5 @@ There are special pages for `Feature Requests`__ and `Code Examples`__, and `Fre
 
 __ wiki/Feature-Requests
 __ wiki/Code-Examples
-__ wiki/Component-Models
 __ wiki/FAQ
 

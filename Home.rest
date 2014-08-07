@@ -1,9 +1,11 @@
 Welcome to the QNET wiki!
 
 This wiki will serve as a platform for users to exchange practical tips on setting up and using the QNET package.
+The current official `Roadmap`__ gives an overview of the vision for how QNET will evolve.
 
 There are special pages for `Feature Requests`__ and `Code Examples`__, and `Frequently Asked Questions`__.
 
+__ wiki/Roadmap
 __ wiki/Feature-Requests
 __ wiki/Code-Examples
 __ wiki/FAQ
